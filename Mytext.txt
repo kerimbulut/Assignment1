@@ -1,0 +1,8 @@
+My name is Kerim.
+I am studying Computer Programming in Toronto.
+I enjoy learning new technologies.
+Coffee and coding are part of my daily routine.
+I love playing online games in my free time.
+I am an international student from Turkey.
+I like teamwork and working in fast-paced environments.
+This is my first Node.js assignment.
